@@ -302,7 +302,7 @@ body{margin:0}
             <div data-dc-tpl="187" class="over" style="color: var(--grn11);">Can</div><div data-dc-tpl="188" class="over" style="color: var(--red11);">Can't</div>
             <div data-dc-tpl="189">✓ Explain a plan</div><div data-dc-tpl="190">✕ Dispatch or approve</div>
             <div data-dc-tpl="191">✓ Compare options</div><div data-dc-tpl="192">✕ Change a price</div>
-            <div data-dc-tpl="193">✓ Summarise a case</div><div data-dc-tpl="194">✕ Clear a safety hold</div>
+            <div data-dc-tpl="193">✓ Summarize a case</div><div data-dc-tpl="194">✕ Clear a safety hold</div>
             <div data-dc-tpl="195">✓ Draft a message</div><div data-dc-tpl="196">✕ Immobilize a vehicle</div>
           </section>
         </div>
@@ -349,7 +349,7 @@ class Component extends DCLogic {
         fresh: [['Dock counts', '2 min', 'ok'], ['GTFS-RT SeaBus', '12 s', 'ok'], ['Forecast v14', '6 min', 'ok'], ['Event feed', 'missing', 'bad']] },
       { label: 'Holds before peak', prompt: 'What needs maintenance first?', q: 'Which bikes need maintenance attention before the 17:30 peak?', asked: '16:31',
         title: '17 bikes on hold. 3 must stay locked', conf: 'High', confCls: 'b-grn', confLow: 'high',
-        answer: 'Three safety holds (EV-0873, EV-1204 and SC-0417) stay locked until a maintenance lead signs off. I can summarise them, but I can\'t clear them. None of the holds changes the 17:30 plan for H-01.',
+        answer: 'Three safety holds (EV-0873, EV-1204 and SC-0417) stay locked until a maintenance lead signs off. I can summarize them, but I can\'t clear them. None of the holds changes the 17:30 plan for H-01.',
         tblCap: 'Holds by type', h1: 'Hold type', h2: 'What happens', h3: 'Count', h4: 'Who decides',
         rows: [
           { a: '■ Safety', b: 'Locked, not rentable', c: '3', d: 'Maintenance lead, with evidence', rec: false, cStyle: red, row: 'background:var(--red3)' },
@@ -359,7 +359,7 @@ class Component extends DCLogic {
         ],
         why: [['+ Case records current', 'ok'], ['+ Telemetry 1 s', 'ok'], ['+ Counts match Quarantine', 'ok']],
         src: 'Quarantine cases (live) · telemetry grid (1 s) · maintenance records',
-        draftLabel: 'Summarise EV-0873 for the lead', draft: 'EV-0873 · safety hold since 15:58 · brake sensor out of range on 3 rides · locked at depot · needs lead sign-off.',
+        draftLabel: 'Summarize EV-0873 for the lead', draft: 'EV-0873 · safety hold since 15:58 · brake sensor out of range on 3 rides · locked at depot · needs lead sign-off.',
         goHref: 'Quarantine.dc.html', goLabel: 'Open Hardware Quarantine →',
         foot: 'Clearing a hold needs the maintenance-lead role and the evidence on the case.',
         steps: ['Quarantine cases · 17 open', 'Telemetry anomalies · last hour', 'Maintenance records · open work orders'],

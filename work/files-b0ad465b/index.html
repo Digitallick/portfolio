@@ -491,7 +491,7 @@ sup.cite a{color:inherit}
     <div class="hero room-h">
       <span class="eyebrow">BCAA × Evo · Fleet operations · AI</span>
       <h1>Fleet Console: from fleet telemetry to operating decisions</h1>
-      <p class="lede">I developed a fleet-operations proof of concept at BCAA and led its approved rollout. It used telemetry and demand forecasts to support pricing tests and proactive rebalancing. The AI proposes an action, and a person approves it before anything changes.</p>
+      <p class="lede">I developed a fleet-operations proof of concept at BCAA and led its approved rollout.</p>
       <div class="facts"><div><b>Client</b><span>BCAA, through its Evo and Evolve shared-mobility services</span></div><div><b>Industry</b><span>Insurance and shared mobility, a regulated setting</span></div><div><b>My role</b><span>Head of Product, Strategic Ventures Incubation</span></div><div><b>Timeframe</b><span>2025 to 2026</span></div><div><b>Team</b><span>I built and led a five-person product team across customer apps, operational platforms, back-office tools and analytics</span></div><div><b>What I owned</b><span>The fleet-operations proof of concept and its approved rollout, plus product requirements and build/buy/partner decisions with engineering for modernization</span></div></div>
       <div id="bHero"></div>
       <div class="herox" data-room="bcaa"></div>
@@ -499,29 +499,18 @@ sup.cite a{color:inherit}
 
     
     <div class="casecopy">
-      <p class="eyebrow">The challenge</p>
-      <p>BCAA created Evo Car Share, which has grown from 250 hybrids in 2015 to 2,500 vehicles, and later added Evolve e-bike and e-scooter share <sup class="cite"><a href="https://www.bcaa.com/media-centre/2025/evo-car-share-10th-birthday" target="_blank" rel="noopener">2</a></sup><sup class="cite"><a href="https://www.bcaa.com/-/media/bcaa/pdfs/community/impact-report/bcaa-2025-impact-report.pdf" target="_blank" rel="noopener">3</a></sup>.</p>
-      <p class="eyebrow">Before: industry context</p>
-      <p>Rebalancing is one of the hardest operating jobs in shared mobility. ITDP's Bikeshare Planning Guide calls it "by far, operators' most significant and costly responsibility" <sup class="cite"><a href="https://itdp.org/wp-content/uploads/2021/05/2018-Bikeshare-Planning-Guide.pdf" target="_blank" rel="noopener">9</a></sup>. In one-way carsharing, research describes the cost of relocating vehicles as "a significant proportion of the total operating cost" <sup class="cite"><a href="https://doi.org/10.1016/j.trb.2019.09.003" target="_blank" rel="noopener">10</a></sup>. Shared cars also spend much of the day unused: a study of free-floating car-share in 12 cities cites an earlier finding of 6% average utilization across 35 cities <sup class="cite"><a href="https://doi.org/10.1016/j.trd.2018.12.018" target="_blank" rel="noopener">8</a></sup>.</p>
-      <p>At BCAA, the telemetry to answer where vehicles would run short already existed. The gap was turning it into pricing and rebalancing decisions that operators could trust. The first decision was where to start: prove that value inside a real operational workflow, before treating platform replacement as the answer. Modernization stayed a separate piece of work, with its own product requirements and build/buy/partner choices.</p>
-      <p class="eyebrow">What I did</p>
-      <p>I built the product team from scratch and led it across customer applications, operational platforms, back-office tools and analytics. For fleet operations, I developed the proof of concept and led its approved rollout.</p>
-      <p>The design keeps a person in charge of every consequential action:</p>
-      <ul>
-        <li><b>See it coming.</b> The forecast shows a range, such as "11–19 bikes short," so the uncertainty is visible. Co-Pilot explains the gap, shows three options with their side effects, and gives confidence in words, with reasons. It can't approve a move, change a price or clear a safety hold.</li>
-        <li><b>Decide and act.</b> Signals are grouped so only the ones that need a person reach one. A dispatcher sees the alert, the proposal, the move and the proof on one screen, and can accept, modify or reject the move. A rejection is logged with its reason.</li>
-        <li><b>Keep it safe.</b> A suggestion never clears a safety hold, and a return to service is limited by role. Advice that depends on a stale data source is withheld. Pricing experiments need approval, the builder can't approve their own test, and a test pauses automatically if margin drops.</li>
-      </ul>
-      <p class="eyebrow">How the AI is checked</p>
-      <p>The boards show how the design checks its own AI. After each window, the outcome is compared with the forecast, and pricing tests are read with switchback and difference-in-differences methods, with a 2% holdout that is never exposed. Feedback is captured for each decision, and retraining goes through review. Confidence is shown in words, and the AI doesn't show a confidence percentage that hasn't been validated. Every decision leaves a record of who decided what, and why.</p>
-      <p>Separately, I owned product requirements and build/buy/partner decisions with engineering for modernizing the portfolio's platform, moving off the monolith to modular AWS.</p>
-      <p class="eyebrow">Results</p>
-      <ul>
-        <li>The fleet work was part of portfolio results of 36% higher profitability and 33% revenue growth. These are portfolio figures, and the fleet work was one contributor.</li>
-        <li>In the separate modernization work, where I owned product requirements and the build/buy/partner decisions with engineering, feature-delivery velocity rose 40% and operating costs fell 53%.</li>
-        <li>Building the product team, its delivery standards and controls cut audit cycles by 45% and closed 93% of compliance gaps, while working toward SOC 2 expectations.</li>
-      </ul>
-    </div>
+        <p class="eyebrow">The challenge</p>
+        <p>BCAA created Evo Car Share, which has grown from 250 hybrids in 2015 to 2,500 vehicles, and later added Evolve e-bike and e-scooter share <sup class="cite"><a href="https://www.bcaa.com/media-centre/2025/evo-car-share-10th-birthday" target="_blank" rel="noopener">2</a></sup><sup class="cite"><a href="https://www.bcaa.com/-/media/bcaa/pdfs/community/impact-report/bcaa-2025-impact-report.pdf" target="_blank" rel="noopener">3</a></sup>.</p>
+        <p class="eyebrow">Before: industry context</p>
+        <p>ITDP's Bikeshare Planning Guide calls rebalancing "by far, operators' most significant and costly responsibility" <sup class="cite"><a href="https://itdp.org/wp-content/uploads/2021/05/2018-Bikeshare-Planning-Guide.pdf" target="_blank" rel="noopener">9</a></sup>.</p>
+        <p class="eyebrow">What I did</p>
+        <p>I developed the proof of concept and led its approved rollout, and a person approves anything consequential.</p>
+        <p class="eyebrow">How the AI is checked</p>
+        <p>After each window, the outcome is compared with the forecast, with a 2% holdout that is never exposed.</p>
+        <p class="eyebrow">Results</p>
+        <p>The fleet work was part of portfolio results of 36% higher profitability and 33% revenue growth.</p>
+        <p>In the separate modernization work, where I owned product requirements and the build/buy/partner decisions with engineering, feature-delivery velocity rose 40% and operating costs fell 53%.</p>
+      </div>
 
     <div class="secthead first"><span class="eyebrow">The screens</span><h2>The screens use illustrative data to show the operating experience and the decision controls.</h2></div>
     <div class="story" id="bStory"></div>
@@ -542,38 +531,22 @@ sup.cite a{color:inherit}
     <div class="hero room-h">
       <span class="eyebrow">BCAA × Evo + Evolve · Rider app · Customer experience</span>
       <h1>A clearer ride, from sign-up to trip ended</h1>
-      <p class="lede">I owned the rider journey for cars and e-bikes, and the trip and billing state model behind it. The work makes each step of a ride clear, from finding a vehicle to confirming the trip has ended and billing has stopped.</p>
+      <p class="lede">I owned the rider journey for cars and e-bikes, and the trip and billing state model behind it.</p>
       <div class="facts"><div><b>Client</b><span>BCAA, through its Evo and Evolve shared-mobility services</span></div><div><b>Industry</b><span>Shared mobility: car share, e-bikes and e-scooters</span></div><div><b>My role</b><span>Head of Product, Strategic Ventures Incubation</span></div><div><b>Timeframe</b><span>2025 to 2026</span></div><div><b>Team</b><span>Part of my five-person product team, which covers customer applications, fleet operations, back-office tools and analytics</span></div><div><b>What I owned</b><span>The rider journey for cars and e-bikes, and the trip and billing state model behind it</span></div></div>
       <div class="herox" data-room="evo"></div>
     </div>
 
     
     <div class="casecopy">
-      <p class="eyebrow">The challenge</p>
-      <p>BCAA runs Evo Car Share with more than 2,500 hybrid and electric cars, and Evolve with more than 1,400 e-bikes and e-scooters across BC <sup class="cite"><a href="https://evo.ca/about" target="_blank" rel="noopener">1</a></sup>. By March 2025, Evo had grown to almost a quarter million members <sup class="cite"><a href="https://www.bcaa.com/media-centre/2025/evo-car-share-10th-birthday" target="_blank" rel="noopener">2</a></sup>. A rider moving between a car, an e-bike and an e-scooter needs the same answers each time: is there a vehicle nearby, what will it cost, did it unlock, and has the trip ended and billing stopped?</p>
-      <p class="eyebrow">Before: industry context</p>
-      <p>Finding a vehicle is a common frustration in shared micromobility. In the American Micromobility Panel, a 2023 UC Davis study, half of participants "had at least once experienced that they could not find an available vehicle nearby," and one-quarter to one-third felt bike and scooter services weren't available when and where they needed them <sup class="cite"><a href="https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/ca23-task3324-a11y.pdf" target="_blank" rel="noopener">11</a></sup>. When the vehicle is found, the rider still needs to trust what the app says about unlocking, ending the trip and billing.</p>
-      <p>The reference experience left several of those answers unclear. The first screen showed a logo, then a menu. Sign-in offered only email and password, and new riders had to find "Become a Member." The home map showed parking pins, so riders had to hunt for a vehicle. Parking rules lived in an article on the website. Help meant leaving the app for the website.</p>
-      <p class="eyebrow">What I did</p>
-      <p>I designed the rider journey around confirmed states rather than optimistic messages. A request, a pending step and a confirmed result each look different, so a rider can tell whether the vehicle unlocked, the trip ended and the charge settled. Billing starts only when the unlock is confirmed.</p>
-      <p>The system architecture board shows the rider app on one shared mobility platform, alongside the support console, fleet operations and payments, with holds kept apart from charges.</p>
-      <p>The before-and-after comparison shows the main changes:</p>
-      <ul>
-        <li><b>First screen:</b> one sentence on what the app does, and one button.</li>
-        <li><b>Sign-in:</b> email, Google, Apple or an existing BCAA account.</li>
-        <li><b>Home map:</b> every nearby vehicle on one map, with destination search on top.</li>
-        <li><b>Choosing a ride:</b> ride types compared side by side, with the selected bike shown on the map.</li>
-        <li><b>Parking:</b> the zone on the map, with spaces left and what to do next.</li>
-        <li><b>Camera access:</b> asked before the camera opens, with the reason.</li>
-        <li><b>Past trips:</b> every trip in one list, with place, time, price and status.</li>
-        <li><b>Payment:</b> one wallet for every vehicle type.</li>
-        <li><b>Getting help:</b> report a trip issue in the app, with the trip and its timestamps attached and the charge held while it's reviewed.</li>
-      </ul>
-      <p class="eyebrow">Results</p>
-      <p>The design connects discovery, ride selection, unlock, parking, trip completion and billing, and shows each state clearly: a request, a pending step and a confirmed result look different. The case includes 22 screens, wireframes, journey and flow maps, and the design system.</p>
-      <p class="eyebrow">The screens</p>
-      <p>The screens show an illustrative experience for cars and e-bikes. You can tap through a full ride, or drag the line to compare the reference experience with the new design.</p>
-    </div>
+        <p class="eyebrow">The challenge</p>
+        <p>BCAA runs Evo Car Share with more than 2,500 hybrid and electric cars, and Evolve with more than 1,400 e-bikes and e-scooters across BC <sup class="cite"><a href="https://evo.ca/about" target="_blank" rel="noopener">1</a></sup>.</p>
+        <p class="eyebrow">Before: industry context</p>
+        <p>In a 2023 UC Davis study, half of participants had at least once been unable to find an available vehicle nearby <sup class="cite"><a href="https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/final-reports/ca23-task3324-a11y.pdf" target="_blank" rel="noopener">11</a></sup>.</p>
+        <p class="eyebrow">What I did</p>
+        <p>I designed around confirmed states rather than optimistic messages.</p>
+        <p class="eyebrow">Results</p>
+        <p>The design connects discovery, ride selection, unlock, parking, trip completion and billing.</p>
+      </div>
 
     <div class="secthead first"><span class="eyebrow">The screens</span><h2>Tap through a ride.</h2><p class="note">Use the buttons inside the phone<span class="dsk">, or jump between steps</span>.</p></div>
     <div id="eAct" style="margin-bottom:24px"></div>
@@ -602,31 +575,13 @@ sup.cite a{color:inherit}
     </div>
     
     <div class="casecopy">
-      <p class="eyebrow">The challenge</p>
-      <p>Grupa launched publicly in the US in April 2023 as a marketplace that matches startups with technical talent from large tech companies, paid in cash, equity or both <sup class="cite"><a href="https://aithority.com/machine-learning/grupa-launches-an-equity-talent-marketplace-revolutionizing-the-future-of-work/" target="_blank" rel="noopener">7</a></sup>. Its launch release described three hurdles it set out to solve for startups and talent working together: access, accountability and acceleration <sup class="cite"><a href="https://aithority.com/machine-learning/grupa-launches-an-equity-talent-marketplace-revolutionizing-the-future-of-work/" target="_blank" rel="noopener">7</a></sup>. Before the platform, sourcing between VCs, startups and talent ran on spreadsheets. Manual screening was capping how fast the supply of talent could grow, and matching had to reflect what startups, investors and talent actually needed.</p>
-      <p class="eyebrow">Before: industry context</p>
-      <p>Hiring technical people takes time. Across recruiting teams in Gem's 2023 Recruiting Benchmarks, the average time to hire was 36 days, with a median of 23 <sup class="cite"><a href="https://lp.gem.com/rs/972-IVV-330/images/2023-Recruiting-Benchmarks-Report?version=0" target="_blank" rel="noopener">15</a></sup>. A marketplace that depends on vetted supply feels that delay at intake, where every new member has to be screened and verified.</p>
-      <p class="eyebrow">What I did</p>
-      <p>I built the marketplace from zero as Head of Product.</p>
-      <ul>
-        <li><b>Intake and verification:</b> I replaced manual screening with self-service intake and automated KYC.</li>
-        <li><b>Matching:</b> I designed multi-variable matching around the needs of VCs and startups, so each match shows its reasons and gaps.</li>
-        <li><b>Partners for the rest:</b> The system architecture shows Grupa owning matching, records and permissions, while money, signatures, identity checks and cap tables stay with specialist partners. Grupa reads their status and never holds funds or issues equity.</li>
-      </ul>
-      <p>The screens show how the three sides work together:</p>
-      <ul>
-        <li><b>Trust the match.</b> AI reads the evidence, and a curator confirms it before anyone relies on it. Curator decisions are logged and can be appealed.</li>
-        <li><b>Get to yes.</b> Each side starts on its own path. Nothing is shared until both sides opt in, and investors see only what founders grant them, through access that expires and is logged. Agreements are versioned, so scope, cash and equity terms stay easy to check.</li>
-        <li><b>Do the work.</b> Milestones, payment status and scope changes sit on one record, and equity is tracked separately from cash.</li>
-      </ul>
-      <p class="eyebrow">Results</p>
-      <ul>
-        <li>Self-service intake and automated KYC cut talent onboarding time by 60%.</li>
-        <li>The vetted talent network grew 40%.</li>
-      </ul>
-      <p class="eyebrow">The screens</p>
-      <p>The screens show an illustrative view of matching, verification and collaboration across the three sides, including AI-assisted review, data-room and agreement examples. Business results are listed above.</p>
-    </div>
+        <p class="eyebrow">The challenge</p>
+        <p>Grupa launched publicly in the US in April 2023 as a marketplace that matches startups with technical talent, paid in cash, equity or both <sup class="cite"><a href="https://aithority.com/machine-learning/grupa-launches-an-equity-talent-marketplace-revolutionizing-the-future-of-work/" target="_blank" rel="noopener">7</a></sup>.</p>
+        <p class="eyebrow">Before: industry context</p>
+        <p>Across recruiting teams in Gem's 2023 Recruiting Benchmarks, the average time to hire was 36 days <sup class="cite"><a href="https://lp.gem.com/rs/972-IVV-330/images/2023-Recruiting-Benchmarks-Report?version=0" target="_blank" rel="noopener">15</a></sup>.</p>
+        <p class="eyebrow">What I did</p>
+        <p>I replaced manual screening with self-service intake and automated KYC.</p>
+      </div>
 
     <div class="secthead first"><span class="eyebrow">The screens</span><h2>The screens show an illustrative view of matching, verification and collaboration.</h2><p class="note">Follow a match from intake and verification to agreement and delivery. The walkthrough makes the experience decisions visible across the three roles.</p></div>
     <div class="story" id="gStory"></div>
@@ -646,34 +601,23 @@ sup.cite a{color:inherit}
     <div class="hero room-h">
       <span class="eyebrow">6ix · Investor relations · Partner-led SaaS</span>
       <h1>From bespoke services to recurring SaaS</h1>
-      <p class="lede">I led 6ix's shift from bespoke investor-relations services to recurring SaaS, building the product team and a partner delivery model. Redesigning onboarding, KYC and self-service activation raised investor conversion 48% and cut support demand 25%.</p>
+      <p class="lede">I led 6ix's shift from bespoke investor-relations services to recurring SaaS, building the product team and a partner delivery model.</p>
       <div class="facts"><div><b>Client</b><span>6ix Inc.</span></div><div><b>Industry</b><span>Capital markets and investor relations, a regulated setting</span></div><div><b>My role</b><span>VP Product Management, Capital Markets Platform</span></div><div><b>Timeframe</b><span>2020 to 2022</span></div><div><b>Team</b><span>I built and led the product team and worked with delivery partners</span></div><div><b>What I owned</b><span>Product-team leadership, partner delivery, onboarding, KYC and the choice of subscription architecture</span></div></div>
       <div id="xHero"></div>
       <div class="herox" data-room="six"></div>
     </div>
     
     <div class="casecopy">
-      <p class="eyebrow">The challenge</p>
-      <p>6ix runs a platform where investors connect with the management teams of public companies through investor events, webcasts and posted financial information <sup class="cite"><a href="https://6ix.com/our-story" target="_blank" rel="noopener">6</a></sup>. It began in metals and mining <sup class="cite"><a href="https://6ix.com/our-story" target="_blank" rel="noopener">6</a></sup>. The business was built on bespoke investor-relations services, which limited how far it could scale. On the investor side, people were dropping off before they activated.</p>
-      <p class="eyebrow">Before: industry context</p>
-      <p>Reaching new investors is the central job for smaller public companies. In IR Magazine's Small &amp; Mid-cap IR 2023 report, 83% of small-cap IR teams ranked targeting new investors among their top three IR objectives <sup class="cite"><a href="https://www.ir-impact.com/wp-content/uploads/2024/11/Small-Mid-cap-IR-2023.pdf" target="_blank" rel="noopener">12</a></sup>. Investors, for their part, increasingly look online: in the Canadian Securities Administrators' 2024 Investor Index, 53% of investors used social media for investment information, up 18 points since 2020 <sup class="cite"><a href="https://www.securities-administrators.ca/wp-content/uploads/2024/07/CSA-2024-Investor-Index-Full-Report.pdf" target="_blank" rel="noopener">13</a></sup>. And sign-up is where many fintech apps lose people. CleverTap's 2022 benchmark found that only 21% of people who installed a fintech app signed up within the first week <sup class="cite"><a href="https://clevertap.com/news/press-release/clevertaps-fintech-benchmark-report-only-1-in-5-users-that-install-fintech-apps-sign-up-within-week-one/" target="_blank" rel="noopener">14</a></sup>.</p>
-      <p class="eyebrow">What I did</p>
-      <p>I led the shift to a recurring SaaS model. The choice was what to own and what to get from partners: we kept ownership of the experience that set 6ix apart and used partners for capabilities that didn't need to be built from scratch. I built the product team and set up the partner delivery model.</p>
-      <ul>
-        <li><b>Architecture:</b> I chose a cloud-native subscription architecture with billing and payment APIs instead of building them in-house. The projected development cost was 65% lower than the in-house estimate.</li>
-        <li><b>Onboarding:</b> I led the redesign of issuer and investor onboarding, KYC and self-service activation, because investors were dropping off before they activated.</li>
-        <li><b>Products:</b> I was product lead for the issuer side of the Investor Experience Platform, which lets issuers host, run and earn from their own investor events, and for the investor side of the Investor Discovery Platform.</li>
-      </ul>
-      <p>The screens in this case show how disclosure, review and corrections work for investors, issuers and reviewers. Sponsored content is labeled and kept separate, every figure keeps its caution and source, corrections are versioned, two people approve a change, and consent is checked when a campaign is sent. The system architecture board shows the outside services the platform relies on, including licensed exchange data, filings from SEDAR+, streaming and captions, and email and SMS delivery.</p>
-      <p class="eyebrow">Results</p>
-      <ul>
-        <li>Redesigning onboarding, KYC and self-service activation raised investor conversion by 48% and cut support demand by 25%.</li>
-        <li>The subscription architecture had a projected development cost 65% lower than the in-house estimate.</li>
-        <li>Company revenue grew about 20% year over year during the shift to recurring SaaS. This is a company-level result.</li>
-      </ul>
-      <p class="eyebrow">The screens</p>
-      <p>The screens show an illustrative view of disclosure, review and the investor experience.</p>
-    </div>
+        <p class="eyebrow">The challenge</p>
+        <p>6ix runs a platform where investors connect with the management teams of public companies <sup class="cite"><a href="https://6ix.com/our-story" target="_blank" rel="noopener">6</a></sup>.</p>
+        <p class="eyebrow">Before: industry context</p>
+        <p>In IR Magazine's research, 83% of small-cap investor relations teams ranked targeting new investors among their top three objectives <sup class="cite"><a href="https://www.ir-impact.com/wp-content/uploads/2024/11/Small-Mid-cap-IR-2023.pdf" target="_blank" rel="noopener">12</a></sup>.</p>
+        <p class="eyebrow">What I did</p>
+        <p>I led the shift to recurring SaaS, at a projected development cost 65% lower than the in-house estimate.</p>
+        <p class="eyebrow">Results</p>
+        <p>Redesigning onboarding, KYC and self-service activation raised investor conversion by 48% and cut support demand by 25%.</p>
+        <p>Company revenue grew about 20% year over year during the shift to recurring SaaS. This is a company-level result.</p>
+      </div>
 
     <div class="secthead first"><span class="eyebrow">The screens</span><h2>The screens show an illustrative view of disclosure, review and the investor experience.</h2><p class="note">Three seats, one record: the investor who reads it, the issuer who corrects it, and the reviewers who approve it.</p></div>
     <div class="story" id="xStory"></div>
@@ -1025,7 +969,7 @@ function bcaa(){
     body:'Co-Pilot reads its sources, shows three options with their side effects, and says “Moderate” with the reasons. It can’t approve; approval happens in Dispatch.',
     pins:[
       {q:'Conversation',x:265,y:130,w:760,h:840,stage:'Ask',title:'Options, sources and a confidence level.',text:'Three options with their side effects, and the confidence said in words, not “99.4%”.'},
-      {q:'Boundaries',x:1035,y:130,w:385,h:1000,stage:'Boundaries',title:'What the AI can’t do is on the screen.',text:'Can explain, compare, summarise and draft. Can’t dispatch, change a price, clear a safety hold or immobilize a vehicle. Missing data is named, never filled in.'}]});
+      {q:'Boundaries',x:1035,y:130,w:385,h:1000,stage:'Boundaries',title:'What the AI can’t do is on the screen.',text:'Can explain, compare, summarize and draft. Can’t dispatch, change a price, clear a safety hold or immobilize a vehicle. Missing data is named, never filled in.'}]});
   Flow(part(),[
     {stage:'Forecast · Zone deficit matrix',title:'Ranges, not points.',body:'The walkthrough uses “11–19 bikes short” to illustrate uncertainty, rather than implying precision with a single number. Values and refresh intervals belong to the scenario, not a measured forecasting-performance claim.',ai:true,
       screen:{src:'bcaa05'}}],{bg:'#F2F3F6'});
@@ -1141,9 +1085,9 @@ function six(){
   const story=$('#xStory'); const part=()=>{ const d=el('div',''); story.append(d); return d; }; const bg={bg:'#121212'};
   Act(part(),1,'Read it','An investor finds a company and judges it on filed facts, not a pitch.');
   Pins(part(),{src:'six04',bg:'#121212',stage:'Investor · Company library',title:'Research, not a sales pitch.',
-    body:'Sponsored is labelled and separate, nothing ranks companies by performance or payment, and every figure keeps its caution.',
+    body:'Sponsored is labeled and separate, nothing ranks companies by performance or payment, and every figure keeps its caution.',
     pins:[
-      {x:220,y:130,w:790,h:430,stage:'Discover',title:'Research, not a sales pitch.',text:'Sponsored is labelled and separate. Nothing ranks companies by performance or payment.'},
+      {x:220,y:130,w:790,h:430,stage:'Discover',title:'Research, not a sales pitch.',text:'Sponsored is labeled and separate. Nothing ranks companies by performance or payment.'},
       {x:220,y:600,w:790,h:390,stage:'Evaluate',title:'Every figure keeps its caution.',text:'Separate resource categories, caution at equal size, and a source on every figure.'}]});
   Flow(part(),[
     {stage:'Investor · Live event',title:'The same answers for everyone.',pain:'Make the same information accessible to everyone.',resp:'Moderated Q&A with captions, transcript and replay.',screen:{src:'six06'}}],bg);

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work With Me | Shany Mo</title>
+<title>Playground | Shany Mo</title>
 <meta name="description" content="Four experiments in AI for regulated work, built around the product questions I care about: what the system can prove, who checks it, and when a person signs off.">
-<meta property="og:title" content="Playground — Shany Mo">
+<meta property="og:title" content="Playground | Shany Mo">
 <meta property="og:description" content="Experiments you can run in your browser, with the problem, the proof and the code.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://shanymo.com/assets/og.png">
@@ -542,7 +542,7 @@ var E=[
   notes:['Checks AI-generated text against finance-pack rules: grounding, phantom citations, prohibited wording, personal data and required disclosures.','Every finding names the rule behind it, so a reviewer sees why, not just what.','The right page runs a JavaScript port of the same checks, live.'],
   read:'Pick a memo, press Run. Flagged sentences are marked in memo.txt; the log shows each check; JSON is the raw result.',
   links:[['github.com/digitallick/attestor','https://github.com/digitallick/attestor']],say:'Try the bad memo first.'},
- {id:'kit',stack:['Agent plugin','Skill files','Evals'],brief:{problem:'General AI assistants miss the traps in regulated product work, such as a missing guardrail or an untestable claim.',who:'Product managers shipping AI features in regulated products.',value:'It helps produce product documents that hold up in review, and each skill is tested against a planted trap.',proof:'Public on GitHub with a worked example. Every skill is evaluated with and without the skill. The numbers come from the v0.1.0 run (Sep 30, 2026, with 2 runs per arm).'},steps:['Press <b>▶ Run</b> to run the evaluations.','Open <b>results</b>.','Compare the trap columns: with the skill, all seven catch the trap.'],tryit:'Open skills.json to see the method behind each skill.',name:'regulated-ai-pm',tags:[['Live','alive'],['Open source']],q:'Do product skills make an AI assistant measurably better?',
+ {id:'kit',stack:['Agent plugin','Skill files','Evals'],brief:{problem:'General AI assistants miss the traps in regulated product work, such as a missing guardrail or an untestable claim.',who:'Product managers shipping AI features in regulated products.',value:'It helps produce product documents that hold up in review, and each skill is tested against a planted trap.',proof:'Public on GitHub with a worked example. Every skill is evaluated with and without the skill. The numbers come from the v0.1.0 run (Sep 30, 2026, with 2 runs per arm). Skill edits made after that run haven\'t been re-measured yet.'},steps:['Press <b>▶ Run</b> to run the evaluations.','Open <b>results</b>.','Compare the trap columns: with the skill, all seven catch the trap.'],tryit:'Open skills.json to see the method behind each skill.',name:'regulated-ai-pm',tags:[['Live','alive'],['Open source']],q:'Do product skills make an AI assistant measurably better?',
   notes:['Seven product-management skills for regulated AI workflows, each grounded in an established method.','Each skill is evaluated on a normal request and on a request with a planted trap, with and without the skill.'],
   read:'Run the evals. The log prints each skill; the table compares scores with and without the skill.',
   links:[['github.com/digitallick/regulated-ai-pm','https://github.com/digitallick/regulated-ai-pm']],say:'No skill, no catch.'},
@@ -550,7 +550,7 @@ var E=[
   notes:['An evidence-backed research workflow with source-linked answers and human review.','attestor checks every draft before anyone sees it.'],
   read:'Run the pipeline. Each stage logs as it completes; the check stage runs attestor on the draft for real.',
   links:[],say:'Sources, or it did not happen.'},
- {id:'ask',stack:['JavaScript','Keyword matching','Published record only'],brief:{problem:'Hiring teams often have the same first questions about my work, the roles I\'m open to and how to get in touch.',who:'',value:'It answers those questions from my published record and points to the source page.',proof:'It answers 11 set questions today, each linked to its source page.',limits:'It matches keywords only.'},steps:['Type a question.','Press <b>Ask</b>.','See the answer and its source.'],tryit:'Ask something off-record, like a favourite colour. It sends you to email instead of guessing.',name:'Ask Mo',tags:[['In progress','hatch'],['Concierge']],q:'Can a portfolio answer for its owner, honestly?',
+ {id:'ask',stack:['JavaScript','Keyword matching','Published record only'],brief:{problem:'Hiring teams often have the same first questions about my work, the roles I\'m open to and how to get in touch.',who:'',value:'It answers those questions from my published record and points to the source page.',proof:'It answers 11 set questions today, each linked to its source page.',limits:'It matches keywords only.'},steps:['Type a question.','Press <b>Ask</b>.','See the answer and its source.'],tryit:'Ask something off-record, like a favorite color. It sends you to email instead of guessing.',name:'Ask Mo',tags:[['In progress','hatch'],['Concierge']],q:'Can a portfolio answer for its owner, honestly?',
   notes:['Quick answers about the work and how to engage me, on every page.','Answers stay within my published record. Anything off-record goes to email.'],
   read:'Type a question. It matches against faq.json and returns the answer with its source, or sends you to email.',
   links:[],say:'Ask me things.'}];

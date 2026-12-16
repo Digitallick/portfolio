@@ -82,6 +82,12 @@ main{padding-bottom:8px !important}
 @media (max-width:900px){.lens{min-height:34px !important;padding:0 12px !important;font-size:11.5px !important;letter-spacing:.3px !important}}
 
 html{scrollbar-gutter:stable}
+html,body{height:100%}
+body{overflow:hidden}
+.screen{height:100dvh;max-height:100dvh;min-height:0 !important;overflow:hidden}
+@media (max-width:900px){.screen{height:100dvh !important;min-height:0 !important;overflow:hidden !important}}
+@media (max-height:820px){h1.hh{font-size:min(2.75rem,6.4vh) !important;min-height:0 !important;margin-top:8px !important}.hrow{margin-top:8px !important}header{padding-top:12px !important;padding-bottom:8px !important}}
+@media (max-width:600px){main h1.hh{font-size:1.875rem !important;margin-top:8px !important}.sitecopy{padding-bottom:12px !important}}
 
 .nav-links a{padding:12px 8px !important;margin:0 -8px;border-radius:8px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 
@@ -144,7 +150,7 @@ a:hover>.mo-logo .mo-o,.mo-logo:hover .mo-o{animation:mohop .55s cubic-bezier(.3
 <link rel="stylesheet" href="/assets/type.css?v=11161847">
 </head>
 <body>
-<noscript><div style="max-width:760px;margin:24px auto;padding:0 16px;font-family:Helvetica,Arial,sans-serif;line-height:1.5"><p><a href="/">Home</a> · <a href="/work/">Work</a> · <a href="/playground/">Playground</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a></p><h1>Senior product leader. I build products and the partnerships that help them scale.</h1><p>ICTC · since December 2026</p><p>Product executive in residence, Mighty Capital · AI Council contributor, Products That Count</p><p>About 14 years leading product. I'm fluent in AI product work and still build.</p><h2>Fleet Console: from fleet telemetry to operating decisions</h2><p>BCAA · Head of Product, Strategic Ventures Incubation · 2025 to 2026</p><p>Part of portfolio results: +36% profitability · +33% revenue</p><p>I built a five-person product team and developed a fleet-operations proof of concept that puts demand forecasts to work in pricing tests and rebalancing, with a person approving each consequential action.</p><h2>From bespoke services to recurring SaaS, delivered with partners</h2><p>6ix · VP Product Management, Capital Markets Platform · 2020 to 2022</p><p>+48% investor conversion · −25% support demand</p><p>I led 6ix's shift from bespoke investor-relations services to recurring SaaS, built the product team and set up a partner delivery model.</p><h2>A three-sided marketplace for VCs, startups and talent, built from zero</h2><p>Grupa · Head of Product, Fintech Marketplace · 2022 to 2023</p><p>−60% talent onboarding time · +40% vetted talent network</p><p>As Head of Product, I built the marketplace from zero and replaced manual screening with self-service intake and automated KYC.</p><h2>Finding markets and partners for a sensing chip</h2><p>EPIC Semiconductors · Director, Product Commercialization · 2015 to 2020</p><p>Use cases, partner pilots and a developer console for a sensing chip, with partnerships across Tier 1 and 2 companies and governments.</p><h2>Research for regulated finance that shows its sources</h2><p>Independent build · Research and diligence platform · 2026</p><p>50 discovery interviews · 5 committed design partners</p><p>A prototype with source-linked answers, human sign-off and evals.</p><p>hello@shanymo.com · <a href="https://www.linkedin.com/in/shanymo/">LinkedIn</a></p></div></noscript>
+<noscript><div style="max-width:760px;margin:24px auto;padding:0 16px;font-family:Helvetica,Arial,sans-serif;line-height:1.5"><p><a href="/">Home</a> · <a href="/work/">Work</a> · <a href="/playground/">Playground</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a></p><h1>Senior product leader. I build products and the partnerships that help them scale.</h1><p>ICTC · since December 2026</p><p>Product executive in residence, Mighty Capital · AI Council contributor, Products That Count</p><p>About 14 years leading product. I'm fluent in AI product work and still build.</p><p><a href="/work/">See my work</a></p><p>hello@shanymo.com · <a href="https://www.linkedin.com/in/shanymo/">LinkedIn</a></p></div></noscript>
 <template id="dc-tpl">
 
 <div class="screen" onPointerMove="{{onMove}}" onPointerLeave="{{onLeave}}" style="position: relative; display: flex; flex-direction: column; background: linear-gradient(to top, #FFF3FE 0%, #FFFFFF 40%); color: #262626; font-family: 'Neue Haas Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15px; letter-spacing: 0.5px">
@@ -180,32 +186,7 @@ a:hover>.mo-logo .mo-o,.mo-logo:hover .mo-o{animation:mohop .55s cubic-bezier(.3
 </div>
 </div>
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 26px 0 24px">
-<p class="eyebrow" style="margin: 0 6px 0 0; font-size: 13.5px; letter-spacing: 0.5px; text-transform: uppercase; color: #262626">Selected work</p>
-<div role="tablist" aria-label="Lenses" class="chips" style="display: flex; flex-wrap: wrap; gap: 8px">
-<template sc-for list="{{lenses}}" as="l" hint-placeholder-count="6">
-<button role="tab" class="lens" aria-selected="{{l.selected}}" onClick="{{l.pick}}" style="{{l.style}}">{{l.label}}</button>
-</template>
-</div>
-<a href="/work/" class="btn hwm" style="margin-left: auto; display: inline-flex; align-items: center; height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 2px solid #262626; background: #262626; color: #FFFFFF; text-decoration: none; font-family: 'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; text-transform: uppercase; font-size: 13.5px">See my work<i class="ar" aria-hidden="true"></i></a>
-</div>
-
-<div role="tabpanel" aria-live="polite" class="proof" style="border-top: 1px solid #262626; padding-top: 24px">
-<div>
-<p style="margin: 0 0 10px; font-size: 13.5px; text-transform: uppercase">{{current.where}}</p>
-<p class="pf-h" style="margin: 0; font-family: 'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 2rem; line-height: 1.05; text-transform: uppercase; letter-spacing: -0.5px">{{current.headline}}</p>
-<template sc-if value="{{current.note}}" hint-placeholder-val="{{ true }}"><p style="margin: 12px 0 0; line-height: 1.45">{{current.note}}</p></template>
-<p class="pf-b" style="margin: 12px 0 0; font-size: 1.05rem; line-height: 1.55; max-width: 68ch">{{current.body}}</p>
-<div style="margin: 14px 0 0; line-height: 1.45"><a href="{{current.href}}" style="white-space: nowrap; text-transform: uppercase; font-size: 13.5px">{{current.cta}}<i class="ar" aria-hidden="true"></i></a><template sc-if value="{{current.hasLock}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true"> · </span><a href="{{current.lockHref}}" style="white-space: nowrap; text-transform: uppercase; font-size: 13.5px">{{current.lockCta}}<i class="ar" aria-hidden="true"></i></a></template></div>
-</div>
-<div>
-<template sc-if value="{{eggNote}}" hint-placeholder-val="{{ false }}">
-<p class="egg" aria-live="polite" style="margin: 0 0 6px; text-align: right; font-size: 12px; text-transform: uppercase">{{eggNote}}</p>
-</template>
-<div ref="{{slotRef}}" class="slot" style="height: 170px; width: 100%"></div>
-<span class="sr">{{current.metric}}</span>
-</div>
-</div>
+<a href="/work/" class="btn hwm" style="margin-top: 28px; display: inline-flex; align-items: center; align-self: flex-start; height: 44px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 2px solid #262626; background: #262626; color: #FFFFFF; text-decoration: none; font-family: 'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; text-transform: uppercase; font-size: 13.5px">See my work<i class="ar" aria-hidden="true"></i></a>
 </main>
 </div>
 

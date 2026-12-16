@@ -343,7 +343,7 @@ body{margin:0}
           </section>
 
           <section data-dc-tpl="116" class="card" style="padding: 14px 16px; display: flex; flex-direction: column; gap: 8px;">
-            <div data-dc-tpl="117" style="display: flex; justify-content: space-between; align-items: center; gap: 8px;"><span data-dc-tpl="118" class="over" style="color: var(--vio11);">✦ Co-Pilot · case summary</span><button data-dc-tpl="119" class="btn" type="button" aria-expanded="false" style="min-height: 32px; padding: 4px 12px; background: var(--vio3); color: var(--vio11); box-shadow: rgb(212, 202, 254) 0px 0px 0px 1px inset;"><span class="sc-interp">Summarise M-2087</span></button></div>
+            <div data-dc-tpl="117" style="display: flex; justify-content: space-between; align-items: center; gap: 8px;"><span data-dc-tpl="118" class="over" style="color: var(--vio11);">✦ Co-Pilot · case summary</span><button data-dc-tpl="119" class="btn" type="button" aria-expanded="false" style="min-height: 32px; padding: 4px 12px; background: var(--vio3); color: var(--vio11); box-shadow: rgb(212, 202, 254) 0px 0px 0px 1px inset;"><span class="sc-interp">Summarize M-2087</span></button></div>
             
           </section>
 
@@ -403,7 +403,7 @@ class Component extends DCLogic {
       rowStyle: s.sel === r[0] ? 'background:var(--blue3);box-shadow:inset 3px 0 0 var(--blue)' : (r[4] === 'safety' ? 'background:var(--red3)' : '') }));
     const lead = s.role === 'lead', ok = s.c1 && s.c2 && s.c3;
     return { tabs, rows,
-      sum: !!s.sum, sumLabel: s.sum ? 'Hide' : 'Summarise M-2087', toggleSum: () => this.setState({ sum: !s.sum }),
+      sum: !!s.sum, sumLabel: s.sum ? 'Hide' : 'Summarize M-2087', toggleSum: () => this.setState({ sum: !s.sum }),
       isOps: String(!lead), isLead: String(lead), asOps: () => this.setState({ role: 'ops' }), asLead: () => this.setState({ role: 'lead' }),
       c1: s.c1, c2: s.c2, c3: s.c3, t1: () => this.setState({ c1: !s.c1 }), t2: () => this.setState({ c2: !s.c2 }), t3: () => this.setState({ c3: !s.c3 }),
       notLead: !lead, released: s.released, cantRelease: !(lead && ok) || s.released,
