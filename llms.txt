@@ -5,7 +5,7 @@
 Shany Mo takes consequential opportunities from discovery through design, experimentation and delivery, for Series A+ companies and enterprise ventures. Engagement: leadership roles, focused projects, advisory and diligence. Contact: hello@shanymo.com.
 
 ## Pages
-- [Work](https://shanymo.com/work/): four cases. BCAA Fleet Console (operator console; part of portfolio results: 36% higher profitability and 33% revenue growth), Evo + Evolve rider app (customer experience walkthrough), 6ix partner-led SaaS (+48% investor conversion, −25% support demand, about 20% annual revenue growth, a company-level result), Grupa 0→1 marketplace (−60% talent onboarding time, +40% vetted talent network).
+- [Work](https://shanymo.com/work/): four cases. 6ix partner-led SaaS (+48% investor conversion, −25% support demand, about 20% annual revenue growth, a company-level result), Grupa 0→1 marketplace (−60% talent onboarding time, +40% vetted talent network), BCAA Fleet Console (operator console; part of portfolio results: 36% higher profitability and 33% revenue growth), Evo + Evolve rider app (customer experience walkthrough).
 - [Inventory](https://shanymo.com/work/inventory/): every project with the business need, what Shany owned and what changed. Rows marked Confidential show the work without client results.
 - [Playground](https://shanymo.com/playground/): hands-on experiments you can run: attestor, regulated-ai-pm, the diligence platform and Ask Mo.
 - [About](https://shanymo.com/about/): who Shany is and how she works: product, design and the business case, owned together. Since December 2026 she has been at ICTC.
